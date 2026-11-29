@@ -13,7 +13,7 @@ const CONTATO_CONFIG = {
     // 1) Crie a chave grátis em https://web3forms.com (use pmsantosneto@gmail.com)
     // 2) Cole a chave no lugar de COLE_SUA_CHAVE_AQUI
     // Sem chave, o botão "Enviar" abre o aplicativo de e-mail do visitante.
-    web3formsKey: "324a0c3d-64dc-4030-9f06-f30a26e56261",
+    web3formsKey: "a87a0cca-eff3-41db-8394-1a858a7749d9",
     emailDestino: "pmsantosneto@gmail.com",
     assunto: "Contato pelo site Entre Nós"
 };
